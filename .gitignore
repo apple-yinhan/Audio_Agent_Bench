@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+models/
+db/
+figures/
+results/tool_calls.jsonl
+results/panns_log.jsonl
+results/smoke*.jsonl

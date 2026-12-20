@@ -1,0 +1,14 @@
+{
+  "dog_bark": 0.26,
+  "baby_cry": 0.11,
+  "knock": 0.1,
+  "glass_break": 0.05,
+  "vacuum_cleaner": 0.01,
+  "alarm_clock": 0.02,
+  "siren": 0.21,
+  "toilet_flush": 0.05,
+  "keyboard_typing": 0.59,
+  "cat": 0.06,
+  "snoring": 0.3,
+  "cough": 0.13
+}

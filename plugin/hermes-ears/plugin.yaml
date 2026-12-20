@@ -1,0 +1,5 @@
+name: hermes-ears
+version: "0.1"
+description: Audio perception tools and home sound-log assistant
+provides_tools:
+  - query_event_log
